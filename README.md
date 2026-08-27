@@ -1,36 +1,44 @@
 # Ajeh-AI
-Experience the future of AI assistance with holographic interface, voice control, and secure cloud synchronization
 
-# React + TypeScript + Vite + Recharts
+> Experience the future of AI assistance with holographic interface, voice control, and secure cloud synchronization.
 
-This is a data dashboard project based on React, TypeScript, Vite, and Recharts.
+---
 
-Currently, two official plugins are available:
+## What It Is
 
-There are already some components in the xxx directory: `@/components/charts`.
+Ajeh-AI is a conceptual AI assistant interface built by Hoopz Blends — exploring holographic UI, voice interaction, and secure cloud sync as the next layer of human-AI interaction.
 
-## Docs
+It sits alongside the six living labs of the Hoopz Blends universe:
 
-Get started with Recharts by reading the [fundamentals page](https://recharts.org/en-US/api).
+- **Cipher Sage OS** (🟢 ONLINE) — the live AI OS with 21 agents
+- **Zero AI** (🟡 DEV) — autonomous intelligence core
+- **Griot AI** (🟡 BUILDING) — cultural intelligence
+- **NYRA AI** (🟡 BUILDING) — human-centered AI
+- **HB Technologies** (🟡 BUILDING) — infrastructure
+- **HBX Ecosystem** (🟡 ECOSYSTEM) — unified hub
 
+---
 
+## Status
 
-## Commands
+**Concept + prototype phase.** The repo contains the initial exploration. The broader vision lives in the HBX-Forge ecosystem and the live Cipher Sage OS.
 
-**Install Dependencies**
+---
 
-```shell
-pnpm i
-```
+## Repo
 
-**Start Preview**
+👉 [github.com/HoopzBlends-AI/Ajeh-AI](https://github.com/HoopzBlends-AI/Ajeh-AI)
 
-```shell
-pnpm run dev
-```
+---
 
-**To build**
+## Founder
 
-```shell
-Pnpm run build
-```
+**Emeka Uzokah (Hoopz Blends)** — Lagos-based creative technologist. 12+ years across IT infrastructure, full-stack development, 3D/VFX, and AI.
+
+- 🌐 [hoopzblends.store](https://hoopzblends.store/)
+- 📧 hoopzblends@gmail.com
+- 🐦 [@HoopzBlends](https://x.com/HoopzBlends)
+
+---
+
+*Part of the Hoopz Blends universe. Built from Lagos. Designed for the world.*
